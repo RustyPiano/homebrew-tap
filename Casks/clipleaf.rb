@@ -1,9 +1,9 @@
 cask "clipleaf" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.10.4"
-  sha256 arm:   "5e52159d429c7ed74fbc03452129cbe8ad5d67f7f793aa7f3647c17ec09cf0c1",
-         intel: "efe13be11534d1801e2d65443e7893a49fb5beb11e342cf73c803f08a3888715"
+  version "2.10.5"
+  sha256 arm:   "a29871f7d3fb2803667a0059ae420122fe935b999f0752e9c79c3367332370a9",
+         intel: "4d9142fdfd10c8f6d934e5f2118982a4a9481294017e002be66d9af68ee53422"
 
   url "https://github.com/RustyPiano/ClipLeaf/releases/download/v#{version}/ClipLeaf_#{version}_#{arch}.dmg"
   name "ClipLeaf"
